@@ -1,6 +1,13 @@
 
 //https://www.youtube.com/watch?v=-RHvF37el-A&t=72s
 
+//git init
+//        git add .
+//        git commit -m "Initial commit"
+//        git remote add origin https://github.com/suloymandal9/Java8_StreamApi.git
+//        git branch -M main
+//        git push -u origin main
+
 
 package StreamApiCheat;
 
